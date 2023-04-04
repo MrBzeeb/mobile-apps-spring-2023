@@ -4,12 +4,12 @@ plugins {
 
 android {
     namespace 'edu.uncc.inclass09'
-    compileSdk 32
+    compileSdk 33
 
     defaultConfig {
         applicationId "edu.uncc.inclass09"
         minSdk 21
-        targetSdk 32
+        targetSdk 33
         versionCode 1
         versionName "1.0"
     }
